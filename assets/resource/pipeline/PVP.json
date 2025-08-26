@@ -1,0 +1,212 @@
+{
+    "PVP进入游戏卡": {
+        "recognition": "OCR",
+        "expected": "商店",
+        "roi": [
+            748,
+            598,
+            176,
+            107
+        ],
+        "pre_delay": 1000,
+        "action": "Click",
+        "target": [
+            1108,
+            630,
+            1,
+            1
+        ],
+        "next": [
+            "进入PVP卡带"
+        ]
+    },
+    "进入PVP卡带": {
+        "recognition": "TemplateMatch",
+        "template": "PVP/PVP.png",
+        "action": "Click",
+        "post_delay": 5000,
+        "next": [
+            "PVP赛季结算",
+            "PVP段位变化1",
+            "开始PVP"
+        ]
+    },
+    "PVP段位变化1": {
+        "recognition": "OCR",
+        "expected": "确认",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "开始PVP"
+        ]
+    },
+    "开始PVP": {
+        "recognition": "TemplateMatch",
+        "template": "副本.png",
+        "action": "Click",
+        "target": [
+            519,
+            412,
+            1,
+            1
+        ],
+        "post_delay": 1500,
+        "next": [
+            "自动战斗"
+        ]
+    },
+    "自动战斗": {
+        "recognition": "OCR",
+        "expected": "自动战斗",
+        "roi": [
+            914,
+            596,
+            89,
+            86
+        ],
+        "pre_delay": 1000,
+        "action": "Click",
+        "target": [
+            960,
+            635,
+            1,
+            1
+        ],
+        "post_delay": 800,
+        "next": [
+            "设置为MAX"
+        ]
+    },
+    "设置为MAX": {
+        "recognition": "OCR",
+        "expected": "MAX",
+        "roi": [
+            321,
+            92,
+            641,
+            531
+        ],
+        "pre_delay": 1000,
+        "action": "Click",
+        "post_delay": 500,
+        "next": [
+            "战斗次数MAX"
+        ]
+    },
+    "战斗次数MAX": {
+        "recognition": "OCR",
+        "expected": "MAX",
+        "roi": [
+            820,
+            417,
+            74,
+            38
+        ],
+        "pre_delay": 1000,
+        "action": "Click",
+        "post_delay": 500,
+        "next": [
+            "开始战斗"
+        ]
+    },
+    "开始战斗": {
+        "recognition": "OCR",
+        "expected": "战斗开始",
+        "roi": [
+            318,
+            101,
+            645,
+            522
+        ],
+        "pre_delay": 1000,
+        "action": "Click",
+        "target": [
+            705,
+            573,
+            1,
+            1
+        ],
+        "next": [
+            "等待结算"
+        ]
+    },
+    "等待结算": {
+        "post_wait_freezes": {
+            "time": 5000,
+            "timeout": 100000,
+            "rate_limit": 30000
+        },
+        "next": [
+            "PVP结算1",
+            "PVP段位变化2"
+        ]
+    },
+    "PVP结算1": {
+        "recognition": "OCR",
+        "expected": "反复战斗结果",
+        "roi": [
+            550,
+            171,
+            182,
+            62
+        ],
+        "pre_delay": 500,
+        "action": "Click",
+        "target": [
+            614,
+            633,
+            1,
+            1
+        ],
+        "post_delay": 500,
+        "next": [
+            "PVP段位变化2",
+            "PVP结算2"
+        ]
+    },
+    "PVP结算2": {
+        "recognition": "OCR",
+        "expected": "离开",
+        "roi": [
+            694,
+            461,
+            585,
+            258
+        ],
+        "pre_delay": 500,
+        "action": "Click",
+        "post_delay": 500,
+        "next": [
+            "PVP段位变化2",
+            "主返回菜单"
+        ]
+    },
+    "PVP赛季结算": {
+        "recognition": "OCR",
+        "expected": "赛季奖励",
+        "roi": [
+            532,
+            47,
+            704,
+            635
+        ],
+        "action": "Click",
+        "target": [
+            1163,
+            643,
+            1,
+            1
+        ],
+        "next": [
+            "PVP段位变化1"
+        ]
+    },
+    "PVP段位变化2": {
+        "recognition": "OCR",
+        "expected": "确认",
+        "action": "Click",
+        "next": [
+            "主返回菜单"
+        ]
+    }
+}
